@@ -1,8 +1,18 @@
+<a name="top"></a>
 # Scraper Spotify 
 
+<p align="center">
+<img src="assets/spotifylogo.png" alt="Description de l'image" width="350" height="" />
+</p>
 
-![Description de l'image](assets/spotifylogo.png)
+<p align="center">
+    <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+    <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+    <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+    <img alt="Elasticsearch" src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white" />
+</p>
 
+<br>
 
 Cette application de web scraping permet d'extraire des données détaillées à partir de Spotify, offrant une vue approfondie des statistiques des artistes, de leurs streams et des tendances musicales par pays. Les données sont récupérées depuis kworb.net, une plateforme qui compile les informations publiques relatives aux performances des artistes et des morceaux sur Spotify.
 
@@ -271,10 +281,13 @@ ESIEE Paris - promo E4 DSIA - 2024
 Louka MORANDI 
 louka.morandi@edu.esiee.fr
 
+
 Nathan LECOIN
 nathan.lecoin@edu.esiee.fr
 
-
 <br>
 
-<p align="center"><a href="#top">⬆ Retour en haut</a></p>
+<p align="center">
+    <a href="#top">⬆️ Back to top</a>
+</p>
+
